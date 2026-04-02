@@ -1,0 +1,2749 @@
+{
+  "items": [
+    {
+      "str": "Trung Đức",
+      "dir": "ltr",
+      "width": 169.104,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        49.4575,
+        7261.1782
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        84.5935,
+        5626.4422
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": true
+    },
+    {
+      "str": "MY LOVE",
+      "dir": "ltr",
+      "width": 217.82399999999993,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        84.5935,
+        5626.4422
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        59.8242,
+        6095.5425
+      ],
+      "fontName": "g_d0_f3",
+      "hasEOL": true
+    },
+    {
+      "str": "Địa điểm tổ chức",
+      "dir": "ltr",
+      "width": 104.72000000000001,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        59.8242,
+        6095.5425
+      ],
+      "fontName": "g_d0_f3",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        102.1831,
+        4780.5215
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": true
+    },
+    {
+      "str": "WELCOME",
+      "dir": "ltr",
+      "width": 249.45600000000005,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        102.1831,
+        4780.5215
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": "To ",
+      "dir": "ltr",
+      "width": 53.472000000000016,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        185.8951,
+        4757.6255
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": false
+    },
+    {
+      "str": "Wedding",
+      "dir": "ltr",
+      "width": 112.08,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        239.36710000000002,
+        4739.6735
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": true
+    },
+    {
+      "str": "ILove You",
+      "dir": "ltr",
+      "width": 160.032,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        48.75910000000002,
+        3966.8255
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        36.9365,
+        3927.9175
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Mình chẳng có những buổi hẹn hò cầu",
+      "dir": "ltr",
+      "width": 199.36800000000005,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        36.9365,
+        3927.9175
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "kỳ, chỉ là cùng nhau ăn một bữa cơm, đi",
+      "dir": "ltr",
+      "width": 206.73600000000002,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        36.9365,
+        3913.5175
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "dạo quanh phố, kể chuyện linh tinh đến",
+      "dir": "ltr",
+      "width": 204.98400000000004,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        36.9365,
+        3899.1175
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "khuya. Nhưng hóa ra, hạnh phúc đôi khi",
+      "dir": "ltr",
+      "width": 209.77079999999998,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        36.9365,
+        3884.7174999999997
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "chỉ giản dị vậy thôi",
+      "dir": "ltr",
+      "width": 100.116,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        36.9365,
+        3870.3174999999997
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        168.9795,
+        2829.5337
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": true
+    },
+    {
+      "str": "Fall in Love",
+      "dir": "ltr",
+      "width": 182.15999999999997,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        168.9795,
+        2829.5337
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": false
+    },
+    {
+      "str": "WEDDING",
+      "dir": "ltr",
+      "width": 239.66400000000002,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        103.3635,
+        2850.9417
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        22.1987,
+        3179.04
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Âm lịch 10/10 |",
+      "dir": "ltr",
+      "width": 76.60800000000002,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        22.1987,
+        3179.04
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "10:00 AM",
+      "dir": "ltr",
+      "width": 51.732,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        47.07469999999999,
+        3164.64
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        21,
+        0,
+        0,
+        21,
+        84.6768,
+        707.375
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": true
+    },
+    {
+      "str": "XÁC NHẬN THAM DỰ",
+      "dir": "ltr",
+      "width": 218.96699999999998,
+      "height": 21,
+      "transform": [
+        21,
+        0,
+        0,
+        21,
+        84.6768,
+        707.375
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        122.752,
+        691.1836
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Bạn sẽ tham dự chứ?",
+      "dir": "ltr",
+      "width": 144.81599999999997,
+      "height": 16,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        122.752,
+        691.1836
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        21,
+        0,
+        0,
+        21,
+        103.9771,
+        442.4438
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": true
+    },
+    {
+      "str": "HỘP MỪNG CƯỚI",
+      "dir": "ltr",
+      "width": 177.91199999999995,
+      "height": 21,
+      "transform": [
+        21,
+        0,
+        0,
+        21,
+        103.9771,
+        442.4438
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        89.8169,
+        264.4492
+      ],
+      "fontName": "g_d0_f6",
+      "hasEOL": true
+    },
+    {
+      "str": "NHÀ TRAI",
+      "dir": "ltr",
+      "width": 75.83999999999999,
+      "height": 16,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        89.8169,
+        264.4492
+      ],
+      "fontName": "g_d0_f6",
+      "hasEOL": true
+    },
+    {
+      "str": "NHÀ GÁI",
+      "dir": "ltr",
+      "width": 69.504,
+      "height": 16,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        227.38490000000002,
+        144.0172
+      ],
+      "fontName": "g_d0_f6",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        88.92090000000002,
+        94.4332
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Cảm ơn tình cảm của mọi người",
+      "dir": "ltr",
+      "width": 222.51200000000003,
+      "height": 16,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        88.92090000000002,
+        94.4332
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "đã đành cho chúng mình.",
+      "dir": "ltr",
+      "width": 175.63200000000003,
+      "height": 16,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        112.58490000000002,
+        75.2332
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Ngày mình chính thức gọi nhau là vợ",
+      "dir": "ltr",
+      "width": 224.84000000000003,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        31.8276,
+        1500.5293
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "chồng, là ngày câu chuyện nhỏ của hai đứa",
+      "dir": "ltr",
+      "width": 262.47200000000004,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        31.8276,
+        1483.7293
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "viết sang một chương mới. Cảm ơn vì đã tìm",
+      "dir": "ltr",
+      "width": 267.47,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        31.8276,
+        1466.9293
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "thấy nhau, và chọn ở lại – mãi mãi.",
+      "dir": "ltr",
+      "width": 212.67400000000004,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        31.8276,
+        1450.1293
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        31.9395,
+        1606.1914
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": true
+    },
+    {
+      "str": "SWEET",
+      "dir": "ltr",
+      "width": 160.89599999999996,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        31.9395,
+        1606.1914
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": true
+    },
+    {
+      "str": "WEDDING",
+      "dir": "ltr",
+      "width": 239.66400000000002,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        31.8435,
+        1554.4474
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        105.0435,
+        1530.2554
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": true
+    },
+    {
+      "str": "Invitation",
+      "dir": "ltr",
+      "width": 152.448,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        105.0435,
+        1530.2554
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        116.7632,
+        635.9209
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Minh sẽ tham dự nhà Gái",
+      "dir": "ltr",
+      "width": 178.25600000000003,
+      "height": 16,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        116.7632,
+        635.9209
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Tiếc quá, mình không",
+      "dir": "ltr",
+      "width": 149.904,
+      "height": 16,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        116.7632,
+        588.9929
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "tham dự được",
+      "dir": "ltr",
+      "width": 95.6,
+      "height": 16,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        116.7632,
+        569.7928999999999
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Minh sẽ tham dự nhà Trai",
+      "dir": "ltr",
+      "width": 181.40800000000007,
+      "height": 16,
+      "transform": [
+        16,
+        0,
+        0,
+        16,
+        116.7632,
+        613.3545
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        13.1324,
+        0,
+        0,
+        13.1324,
+        147.7173,
+        513.7773
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": true
+    },
+    {
+      "str": "GỬI XÁC NHẬN",
+      "dir": "ltr",
+      "width": 97.81011520000001,
+      "height": 13.1324,
+      "transform": [
+        13.1324,
+        0,
+        0,
+        13.1324,
+        147.7173,
+        513.7773
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        113.7134,
+        2177.1157
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Tụi mình đã cùng nhau chọn từng bông",
+      "dir": "ltr",
+      "width": 239.06400000000005,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        113.7134,
+        2177.1157
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "hoa, từng bộ trang phục cho ngày ấy.",
+      "dir": "ltr",
+      "width": 225.30200000000005,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        127.86739999999999,
+        2160.3156999999997
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Mỗi chi tiết nhỏ đều mang trong đó một",
+      "dir": "ltr",
+      "width": 242.13000000000002,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        110.64739999999999,
+        2143.5156999999995
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "chút hồi hộp, một chút háo hức, và rất",
+      "dir": "ltr",
+      "width": 229.06519999999998,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        123.70939999999999,
+        2126.7156999999993
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "nhiều yêu thương.",
+      "dir": "ltr",
+      "width": 108.99000000000001,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        244.1794,
+        2109.915699999999
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Thương một, để sau mỗi năm lại thương",
+      "dir": "ltr",
+      "width": 242.5780000000001,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        105.1034,
+        2791.085699999999
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "lên mười Em có anh ở trong đời, anh có",
+      "dir": "ltr",
+      "width": 236.96260000000007,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        110.7174,
+        2774.285699999999
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "em, là được rồi",
+      "dir": "ltr",
+      "width": 89.50059999999998,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        258.1794,
+        2757.485699999999
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        70,
+        0,
+        0,
+        70,
+        25.7266,
+        3311.4233
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": true
+    },
+    {
+      "str": "28",
+      "dir": "ltr",
+      "width": 73.08,
+      "height": 70,
+      "transform": [
+        70,
+        0,
+        0,
+        70,
+        25.7266,
+        3311.4233
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": true
+    },
+    {
+      "str": "12",
+      "dir": "ltr",
+      "width": 52.99,
+      "height": 70,
+      "transform": [
+        70,
+        0,
+        0,
+        70,
+        45.8166,
+        3258.7133
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": true
+    },
+    {
+      "str": "26",
+      "dir": "ltr",
+      "width": 77.56,
+      "height": 70,
+      "transform": [
+        70,
+        0,
+        0,
+        70,
+        21.2466,
+        3203.3433
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        47.3027,
+        3374.2695
+      ],
+      "fontName": "g_d0_f3",
+      "hasEOL": true
+    },
+    {
+      "str": "THỨ BẢY",
+      "dir": "ltr",
+      "width": 51.93480000000001,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        47.3027,
+        3374.2695
+      ],
+      "fontName": "g_d0_f3",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        147.1667,
+        4698.4095
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Ba tháng sau, chúng mình chẳng cần lý",
+      "dir": "ltr",
+      "width": 205.70280000000002,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        147.1667,
+        4698.4095
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "do gì lớn lao, Chỉ biết là muốn cùng",
+      "dir": "ltr",
+      "width": 184.46400000000003,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        168.4067,
+        4684.0095
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "nhau đi hết đoạn đường còn lại. Và thế",
+      "dir": "ltr",
+      "width": 199.88400000000007,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        152.9867,
+        4669.6095000000005
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "là, một đám cưới ra đời — tròn tám",
+      "dir": "ltr",
+      "width": 181.608,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        171.26270000000002,
+        4655.209500000001
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "tháng kể từ ngày bắt đầu yêu.",
+      "dir": "ltr",
+      "width": 155.256,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        197.95070000000004,
+        4640.809500000001
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Mình gặp nhau vào mùa nắng đẹp nhất của năm. Ngày 30",
+      "dir": "ltr",
+      "width": 305.808,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        47.86670000000004,
+        4993.477500000001
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "tháng 3 - bình yên như bao ngày khác,",
+      "dir": "ltr",
+      "width": 200.88000000000005,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        100.49870000000004,
+        4979.077500000001
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Chỉ là từ hôm đó, thế giới của hai đứa bỗng có thêm một người",
+      "dir": "ltr",
+      "width": 323.72399999999993,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        38.914700000000046,
+        4964.677500000002
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "để chờ, để nhớ, để thương.",
+      "dir": "ltr",
+      "width": 134.12399999999997,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        133.88270000000003,
+        4950.277500000002
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "(Hồng Sơn, Hà Nội)",
+      "dir": "ltr",
+      "width": 103.22400000000002,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        46.91870000000003,
+        5054.821500000002
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Bố: Nguyễn Viết Cường",
+      "dir": "ltr",
+      "width": 122.26920000000001,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        39.76670000000003,
+        5090.281500000002
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Mẹ: Trần Thị Mơ",
+      "dir": "ltr",
+      "width": 88.49879999999999,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        56.65070000000003,
+        5075.881500000002
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "(Hồng Sơn, Hà Nội)",
+      "dir": "ltr",
+      "width": 103.22399999999993,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        237.81470000000002,
+        5056.045500000002
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Bố: Nguyễn Viết Cường",
+      "dir": "ltr",
+      "width": 122.26919999999998,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        230.66270000000003,
+        5091.505500000002
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Mẹ: Trần Thị Mơ",
+      "dir": "ltr",
+      "width": 88.49879999999993,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        247.54670000000004,
+        5077.105500000002
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        36,
+        0,
+        0,
+        36,
+        233.1143,
+        5134.2324
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": true
+    },
+    {
+      "str": "Ngọc Thảo",
+      "dir": "ltr",
+      "width": 112.82400000000001,
+      "height": 36,
+      "transform": [
+        36,
+        0,
+        0,
+        36,
+        233.1143,
+        5134.2324
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": false
+    },
+    {
+      "str": "Trung Đức",
+      "dir": "ltr",
+      "width": 126.82799999999999,
+      "height": 36,
+      "transform": [
+        36,
+        0,
+        0,
+        36,
+        39.830299999999994,
+        5135.7444
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        80.9185,
+        5582.5513
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Gửi đến bạn tấm thiệp cưới đầy yêu thương.",
+      "dir": "ltr",
+      "width": 228.50399999999996,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        80.9185,
+        5582.5513
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Những ai nhận được lời mời này đều là những người đặc biệt",
+      "dir": "ltr",
+      "width": 316.15199999999993,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        36.9265,
+        5568.1513
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "với bọn mình.",
+      "dir": "ltr",
+      "width": 70.55999999999999,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        159.8905,
+        5553.751300000001
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Mong bạn và gia đình sẽ đến chung vui,",
+      "dir": "ltr",
+      "width": 207.12000000000006,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        91.6105,
+        5539.351300000001
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Cùng chứng kiến khoảnh khắc hạnh phúc nhất của hai đứa.",
+      "dir": "ltr",
+      "width": 310.392,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        39.974500000000006,
+        5524.9513000000015
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Cảm ơn vì luôn bên cạnh và yêu thương.",
+      "dir": "ltr",
+      "width": 209.02800000000002,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        90.65050000000001,
+        5510.551300000002
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Bọn mình rất mong được gặp bạn trong ngày vui này!",
+      "dir": "ltr",
+      "width": 280.63200000000006,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        54.68650000000001,
+        5496.151300000002
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        61.9155,
+        6072.7261
+      ],
+      "fontName": "g_d0_f3",
+      "hasEOL": true
+    },
+    {
+      "str": "Gọi ngay chú rể",
+      "dir": "ltr",
+      "width": 97.8306,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        61.9155,
+        6072.7261
+      ],
+      "fontName": "g_d0_f3",
+      "hasEOL": true
+    },
+    {
+      "str": "Gọi ngay cô dâu",
+      "dir": "ltr",
+      "width": 99.2866,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        61.9155,
+        6045.4009
+      ],
+      "fontName": "g_d0_f3",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        128.5135,
+        5839.264899999999
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": true
+    },
+    {
+      "str": "(Tại gia đình nhà trai)",
+      "dir": "ltr",
+      "width": 135.98339999999993,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        128.5135,
+        5839.264899999999
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": true
+    },
+    {
+      "str": "LỄ THÀNH HÔN ĐƯỢC TỔ CHỨC",
+      "dir": "ltr",
+      "width": 220.98999999999998,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        88.05349999999999,
+        5952.160899999999
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        24,
+        0,
+        0,
+        24,
+        171.6738,
+        5919.4326
+      ],
+      "fontName": "g_d0_f8",
+      "hasEOL": true
+    },
+    {
+      "str": "8:00",
+      "dir": "ltr",
+      "width": 51.36,
+      "height": 24,
+      "transform": [
+        24,
+        0,
+        0,
+        24,
+        171.6738,
+        5919.4326
+      ],
+      "fontName": "g_d0_f8",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        36,
+        0,
+        0,
+        36,
+        116.6357,
+        5860.5005
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": true
+    },
+    {
+      "str": "28",
+      "dir": "ltr",
+      "width": 37.58399999999999,
+      "height": 36,
+      "transform": [
+        36,
+        0,
+        0,
+        36,
+        116.6357,
+        5860.5005
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 0.8350000000000001,
+      "height": 0,
+      "transform": [
+        36,
+        0,
+        0,
+        36,
+        154.2197,
+        5860.5005
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": false
+    },
+    {
+      "str": "12",
+      "dir": "ltr",
+      "width": 27.252,
+      "height": 36,
+      "transform": [
+        36,
+        0,
+        0,
+        36,
+        184.2797,
+        5860.5005
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 0.6909999999999994,
+      "height": 0,
+      "transform": [
+        36,
+        0,
+        0,
+        36,
+        211.5317,
+        5860.5005
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": false
+    },
+    {
+      "str": "26",
+      "dir": "ltr",
+      "width": 39.88799999999999,
+      "height": 36,
+      "transform": [
+        36,
+        0,
+        0,
+        36,
+        236.40769999999998,
+        5860.5005
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        169.5176,
+        5903.6885
+      ],
+      "fontName": "g_d0_f3",
+      "hasEOL": true
+    },
+    {
+      "str": "THỨ BẢY",
+      "dir": "ltr",
+      "width": 51.934799999999996,
+      "height": 12,
+      "transform": [
+        12,
+        0,
+        0,
+        12,
+        169.5176,
+        5903.6885
+      ],
+      "fontName": "g_d0_f3",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        79.7388,
+        7049.8369
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": true
+    },
+    {
+      "str": "WEDDING",
+      "dir": "ltr",
+      "width": 239.66400000000002,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        79.7388,
+        7049.8369
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        75.9312,
+        6751.3789
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": true
+    },
+    {
+      "str": "THIỆP MỜI CƯỚI CỦA CHÚNG MÌNH",
+      "dir": "ltr",
+      "width": 247.0314,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        75.9312,
+        6751.3789
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        134.11520000000002,
+        6734.2289
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Trân trọng kính mời",
+      "dir": "ltr",
+      "width": 123.27000000000002,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        134.11520000000002,
+        6734.2289
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        36,
+        0,
+        0,
+        36,
+        61.1519,
+        6700.0093
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": true
+    },
+    {
+      "str": "Bạn Trangvà anh Nam",
+      "dir": "ltr",
+      "width": 253.764,
+      "height": 36,
+      "transform": [
+        36,
+        0,
+        0,
+        36,
+        61.1519,
+        6700.0093
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        66.3862,
+        6348.3882
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Số 9 - ngách 2, ngõ 33 đường Hùng Vương,",
+      "dir": "ltr",
+      "width": 261.38,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        66.3862,
+        6348.3882
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "Phường Vĩnh Yên, Tỉnh Phú Thọ",
+      "dir": "ltr",
+      "width": 192.94800000000004,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        100.40620000000001,
+        6331.5882
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        48.2539,
+        7018.5479
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": true
+    },
+    {
+      "str": "Fall in Love Wedding",
+      "dir": "ltr",
+      "width": 302.64,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        48.2539,
+        7018.5479
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        104.9521,
+        6428.5
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": true
+    },
+    {
+      "str": "(Tức ngày 9 tháng 10 âm lịch)",
+      "dir": "ltr",
+      "width": 181.60940000000005,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        104.9521,
+        6428.5
+      ],
+      "fontName": "g_d0_f4",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        87.9421,
+        6600.238
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": true
+    },
+    {
+      "str": "ĐẾN DỰ BUỔI TIỆC CHUNG VUI",
+      "dir": "ltr",
+      "width": 212.81540000000004,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        87.9421,
+        6600.238
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": true
+    },
+    {
+      "str": "CÙNG GIA ĐÌNH CHÚNG TÔI VÀO LÚC",
+      "dir": "ltr",
+      "width": 257.55659999999983,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        65.5701,
+        6583.438
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": true
+    },
+    {
+      "str": "NHÀ HÀNG TRỐNG DỒNG",
+      "dir": "ltr",
+      "width": 178.346,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        106.9224,
+        6384.0273
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": true
+    },
+    {
+      "str": "Tại",
+      "dir": "ltr",
+      "width": 19.683999999999994,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        185.1544,
+        6398.9373
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": true
+    },
+    {
+      "str": "16:00, Thứ Sáu",
+      "dir": "ltr",
+      "width": 92.72200000000001,
+      "height": 14,
+      "transform": [
+        14,
+        0,
+        0,
+        14,
+        149.1044,
+        6557.1653
+      ],
+      "fontName": "g_d0_f5",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        70,
+        0,
+        0,
+        70,
+        54.791,
+        6477.4233
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": true
+    },
+    {
+      "str": "28",
+      "dir": "ltr",
+      "width": 73.08,
+      "height": 70,
+      "transform": [
+        70,
+        0,
+        0,
+        70,
+        54.791,
+        6477.4233
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 0.6399999999999998,
+      "height": 0,
+      "transform": [
+        70,
+        0,
+        0,
+        70,
+        127.87100000000001,
+        6477.4233
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": false
+    },
+    {
+      "str": "12 26",
+      "dir": "ltr",
+      "width": 169.89,
+      "height": 70,
+      "transform": [
+        70,
+        0,
+        0,
+        70,
+        172.671,
+        6477.4233
+      ],
+      "fontName": "g_d0_f7",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        166.4829,
+        7195.668
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": true
+    },
+    {
+      "str": "Ngọc Thảo",
+      "dir": "ltr",
+      "width": 150.43200000000002,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        166.4829,
+        7195.668
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        30,
+        0,
+        0,
+        30,
+        51.6616,
+        7335.0103
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": true
+    },
+    {
+      "str": "GROOM",
+      "dir": "ltr",
+      "width": 122.46000000000002,
+      "height": 30,
+      "transform": [
+        30,
+        0,
+        0,
+        30,
+        51.6616,
+        7335.0103
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 2.4179999999999997,
+      "height": 0,
+      "transform": [
+        30,
+        0,
+        0,
+        30,
+        174.1216,
+        7335.0103
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": "BRIDE",
+      "dir": "ltr",
+      "width": 93,
+      "height": 30,
+      "transform": [
+        30,
+        0,
+        0,
+        30,
+        246.6616,
+        7335.0403
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": true
+    },
+    {
+      "str": "YOU ARE",
+      "dir": "ltr",
+      "width": 50.016999999999996,
+      "height": 11,
+      "transform": [
+        11,
+        0,
+        0,
+        11,
+        46.1064,
+        7978.6133
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 19.126,
+      "height": 0,
+      "transform": [
+        11,
+        0,
+        0,
+        11,
+        96.12339999999998,
+        7978.6133
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": "MY LIFE",
+      "dir": "ltr",
+      "width": 43.36199999999997,
+      "height": 11,
+      "transform": [
+        11,
+        0,
+        0,
+        11,
+        306.50939999999997,
+        7978.9653
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": "THE LOVE OF",
+      "dir": "ltr",
+      "width": 72.52299999999998,
+      "height": 11,
+      "transform": [
+        11,
+        0,
+        0,
+        11,
+        165.31339999999997,
+        7977.6343
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        179.6313,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": true
+    },
+    {
+      "str": "It's",
+      "dir": "ltr",
+      "width": 14.645279999999996,
+      "height": 11.2656,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        179.6313,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 0.10199999999999883,
+      "height": 0,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        194.27658000000002,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": "been",
+      "dir": "ltr",
+      "width": 22.20449760000001,
+      "height": 11.2656,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        195.4256712,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 0.10199999999999883,
+      "height": 0,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        217.6301688,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": "a",
+      "dir": "ltr",
+      "width": 6.19608,
+      "height": 11.2656,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        218.77926,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 0.10199999999999883,
+      "height": 0,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        224.97534,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": "long",
+      "dir": "ltr",
+      "width": 20.616047999999985,
+      "height": 11.2656,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        226.12443119999998,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 0.10199999999999883,
+      "height": 0,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        246.74047919999992,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": "time,",
+      "dir": "ltr",
+      "width": 22.497403200000015,
+      "height": 11.2656,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        247.8895703999999,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 0.10199999999999883,
+      "height": 0,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        270.3869735999999,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": "see",
+      "dir": "ltr",
+      "width": 13.92428159999998,
+      "height": 11.2656,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        271.5360647999999,
+        7912.7974
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": true
+    },
+    {
+      "str": "you",
+      "dir": "ltr",
+      "width": 17.416617599999995,
+      "height": 11.2656,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        179.6313,
+        7899.27868
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 0.10199999999999883,
+      "height": 0,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        197.04791759999998,
+        7899.27868
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": "at",
+      "dir": "ltr",
+      "width": 10.1277744,
+      "height": 11.2656,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        198.19700879999996,
+        7899.27868
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 0.10199999999999883,
+      "height": 0,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        208.32478319999996,
+        7899.27868
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": "the",
+      "dir": "ltr",
+      "width": 14.217187199999989,
+      "height": 11.2656,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        209.47387439999994,
+        7899.27868
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": " ",
+      "dir": "ltr",
+      "width": 0.10199999999999883,
+      "height": 0,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        223.69106159999993,
+        7899.27868
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": "wedding!",
+      "dir": "ltr",
+      "width": 44.09243183999997,
+      "height": 11.2656,
+      "transform": [
+        11.2656,
+        0,
+        0,
+        11.2656,
+        224.8401527999999,
+        7899.27868
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": true
+    },
+    {
+      "str": "28.12.2026",
+      "dir": "ltr",
+      "width": 47.88,
+      "height": 10,
+      "transform": [
+        10,
+        0,
+        0,
+        10,
+        202.1523,
+        7819.5137
+      ],
+      "fontName": "g_d0_f9",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        96.0449,
+        7886.335
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": true
+    },
+    {
+      "str": "WE",
+      "dir": "ltr",
+      "width": 74.4,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        96.0449,
+        7886.335
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    },
+    {
+      "str": "",
+      "dir": "ltr",
+      "width": 0,
+      "height": 0,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        124.2209,
+        7833.775
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": true
+    },
+    {
+      "str": "Married",
+      "dir": "ltr",
+      "width": 124.03200000000001,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        124.2209,
+        7833.775
+      ],
+      "fontName": "g_d0_f1",
+      "hasEOL": false
+    },
+    {
+      "str": "GOT",
+      "dir": "ltr",
+      "width": 105.98400000000001,
+      "height": 48,
+      "transform": [
+        48,
+        0,
+        0,
+        48,
+        173.66090000000003,
+        7857.295
+      ],
+      "fontName": "g_d0_f2",
+      "hasEOL": false
+    }
+  ],
+  "styles": {
+    "g_d0_f1": {
+      "fontFamily": "serif",
+      "ascent": 1.196,
+      "descent": -0.584,
+      "vertical": false
+    },
+    "g_d0_f2": {
+      "fontFamily": "serif",
+      "ascent": 1.369,
+      "descent": -0.669,
+      "vertical": false
+    },
+    "g_d0_f3": {
+      "fontFamily": "serif",
+      "ascent": 1,
+      "descent": -0.3,
+      "vertical": false
+    },
+    "g_d0_f4": {
+      "fontFamily": "serif",
+      "ascent": 1,
+      "descent": -0.3,
+      "vertical": false
+    },
+    "g_d0_f5": {
+      "fontFamily": "serif",
+      "ascent": 1,
+      "descent": -0.3,
+      "vertical": false
+    },
+    "g_d0_f6": {
+      "fontFamily": "sans-serif",
+      "ascent": 1.1083984375,
+      "descent": -0.263671875,
+      "vertical": false
+    },
+    "g_d0_f7": {
+      "fontFamily": "sans-serif",
+      "ascent": 0.856,
+      "descent": -0.212,
+      "vertical": false
+    },
+    "g_d0_f8": {
+      "fontFamily": "serif",
+      "ascent": 1,
+      "descent": -0.3,
+      "vertical": false
+    },
+    "g_d0_f9": {
+      "fontFamily": "serif",
+      "ascent": 0.705,
+      "descent": -0.241,
+      "vertical": false
+    }
+  },
+  "lang": null
+}
